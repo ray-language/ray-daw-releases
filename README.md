@@ -53,6 +53,7 @@ them, once: updates do not fetch them again.
 | Ray303 | acid bass line synthesizer, with accents and slides | – | none: a port of [Open303](https://github.com/RobinSchmidt/Open303) (MIT) |
 | Ray Grand | concert grand, 16 velocity layers | 237 MB | [Salamander Grand Piano](https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html) by Alexander Holm (CC BY 3.0) |
 | Ray Bass | three electric basses and a double bass | 11 to 29 MB each | [Karoryfer Samples](https://www.karoryfer.com) (CC0) |
+| Ray Electric | three electric guitars, open and palm-muted, for the Amp insert | 24, 77 and 35 MB | [EG-IPT](https://zenodo.org/records/15205644) by Marco Fiorini, Nicolas Brochec, Joakim Borg and Riccardo Pasini (CC BY 4.0), [Black And Green Guitars](https://github.com/sfzinstruments/karoryfer.black-and-green-guitars) (CC0) |
 | Ray Strings | string sections, and solo violin and cello | 139 MB, soloists 83 MB | [VSCO 2 CE](https://github.com/sgossner/VSCO-2-CE) and [Karoryfer and bigcat](https://github.com/sfzinstruments/karoryfer-bigcat.cello) (CC0) |
 | Ray Brass | trumpets, trombones, horns and tuba | 66 MB | [VSCO 2 CE](https://github.com/sgossner/VSCO-2-CE) (CC0) |
 | Ray Sax | alto, tenor, baritone and soprano, in two sets | 98 MB | [Weresax](https://github.com/sfzinstruments/karoryfer.weresax), [Bear Sax](https://github.com/sfzinstruments/karoryfer.bear-sax) and [VCSL](https://github.com/sgossner/VCSL) (CC0), [MTG Solo Saxophones](https://github.com/sfzinstruments/MTG.SoloSax) (CC BY 4.0) |
@@ -62,13 +63,26 @@ them, once: updates do not fetch them again.
   <img src="screenshots/mixer-0.13.png" alt="The mixer with the same salsa: Ray Percussion, Ray Grand, Ray Brass, Ray Sax and Ray Bass, their inserts, faders and meters" width="900">
 </p>
 
-**Compose** (⇧⌘K) writes drums, percussion, piano, bass, strings, brass and saxophones from your chords,
-in 20 styles from rock to salsa, and can follow a track you already have. The drums and the melody come from a local model, the
+**Compose** (⇧⌘K) writes drums, percussion, electric guitar, piano, bass, strings, brass and saxophones from your
+chords, in 22 styles from metal to salsa, and can follow a track you already have. The drums and the melody come from a local model, the
 [Anticipatory Music Transformer](https://huggingface.co/stanford-crfm/music-large-800k) (Apache 2.0), which the panel
 downloads once (796 MB); nothing you compose leaves your computer.
 
 **Effects.** Parametric EQ, compressor, delay, reverb, drive, a guitar amplifier, gain and a spectrum
 analyzer, besides the Audio Unit and VST3 plug-ins you have.
+
+**Sound packages.** RayDaw downloads them by itself; there is nothing to install by hand. Each is a release of this
+repository, listed among the app's by date:
+
+| Instrument | Packages |
+|---|---|
+| Drums | [Virtuosity](https://github.com/ray-language/ray-daw-releases/releases/tag/ray-kit-virtuosity-1), [DRS](https://github.com/ray-language/ray-daw-releases/releases/tag/ray-kit-drs-1) |
+| Ray Grand | [Ray Grand](https://github.com/ray-language/ray-daw-releases/releases/tag/ray-grand-1) |
+| Ray Bass | [Darkblack](https://github.com/ray-language/ray-daw-releases/releases/tag/ray-bass-darkblack-1), [Growlybass](https://github.com/ray-language/ray-daw-releases/releases/tag/ray-bass-growlybass-1), [Meatbass](https://github.com/ray-language/ray-daw-releases/releases/tag/ray-bass-meatbass-1), [Swagbass](https://github.com/ray-language/ray-daw-releases/releases/tag/ray-bass-swagbass-1) |
+| Ray Electric | [Solid](https://github.com/ray-language/ray-daw-releases/releases/tag/ray-electric-solid-1), [Green](https://github.com/ray-language/ray-daw-releases/releases/tag/ray-electric-green-1), [Black](https://github.com/ray-language/ray-daw-releases/releases/tag/ray-electric-black-1) |
+| Ray Strings | [Sections](https://github.com/ray-language/ray-daw-releases/releases/tag/ray-strings-1), [Soloists](https://github.com/ray-language/ray-daw-releases/releases/tag/ray-strings-solo-1) |
+| Ray Brass, Ray Sax, Ray Percussion | [Brass](https://github.com/ray-language/ray-daw-releases/releases/tag/ray-brass-1), [Sax](https://github.com/ray-language/ray-daw-releases/releases/tag/ray-sax-1), [Percussion](https://github.com/ray-language/ray-daw-releases/releases/tag/ray-perc-1) |
+| Compose | [the model](https://github.com/ray-language/ray-daw-releases/releases/tag/ray-composer-1) |
 
 **Not yet:** hardware MIDI, time stretching and pitch shifting; Compose writes in 4/4 only.
 
@@ -138,6 +152,24 @@ RayDaw to quit (⌥⌘⎋): it kept a recovery copy of the unsaved changes, and 
 that editor again.
 
 ## Versions
+
+### 0.14.0 · 30 December 2026
+
+**Ray Electric: recorded electric guitars**
+- A new instrument with three guitars: **Solid**, a solid body with two humbuckers and both pickups to choose from; **Green**, a bright hollow body; and **Black**, a rounder one.
+- **Palm Mute**: never, always, or only on the soft notes, so one part can have both. **Take** plays the same part as a second guitarist would, with other recordings: two tracks, one to each side, sound like two players.
+- They come straight from the pickups: add the Amp insert to the track.
+- Each guitar is downloaded the first time you choose it (24 MB, 77 MB and 35 MB).
+
+**Compose**
+- Two new styles: **Metal**, a riff that the bass and the bass drum follow, with a guitar on each side (below 110 BPM it is the slow kind), and **Dream Pop**.
+- An **electric guitar** in rock, pop, funk, disco, reggae and afrobeat, if you have downloaded theirs: Solid for rock, funk and afrobeat, Green for pop and disco, Black for reggae. Without it the piano has the chords.
+- Every style has a mix of its own: levels, places between the speakers and echoes.
+- Rock no longer starts with strings; you can still add them.
+
+**Credits**: Solid is made from [EG-IPT](https://zenodo.org/records/15205644) by Marco Fiorini, Nicolas Brochec, Joakim Borg and Riccardo Pasini ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), cut, tuned, levelled and resampled; Green and Black from [Black And Green Guitars](https://github.com/sfzinstruments/karoryfer.black-and-green-guitars) by Karoryfer Samples (CC0).
+
+Built with raylang 1.27.140.
 
 ### 0.13.0 · 29 December 2026
 
