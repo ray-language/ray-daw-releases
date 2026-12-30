@@ -67,9 +67,10 @@ them, once: updates do not fetch them again.
 chords, in 22 styles from metal to salsa, and can follow a track you already have. The drums and the melody come from a local model, the
 [Anticipatory Music Transformer](https://huggingface.co/stanford-crfm/music-large-800k) (Apache 2.0), which the panel
 downloads once (796 MB); nothing you compose leaves your computer.
+Each style has a mix of its own, and a new song comes out at about −14 LUFS, the level of the streaming services.
 
-**Effects.** Parametric EQ, compressor, delay, reverb, drive, a guitar amplifier, gain and a spectrum
-analyzer, besides the Audio Unit and VST3 plug-ins you have.
+**Effects.** Parametric EQ, compressor, limiter, delay, reverb, drive, a guitar amplifier, gain and a
+spectrum analyzer, besides the Audio Unit and VST3 plug-ins you have.
 
 **Sound packages.** RayDaw downloads them by itself; there is nothing to install by hand. Each is a release of this
 repository, listed among the app's by date:
@@ -152,6 +153,22 @@ RayDaw to quit (⌥⌘⎋): it kept a recovery copy of the unsaved changes, and 
 that editor again.
 
 ## Versions
+
+### 0.15.0 · 30 December 2026
+
+**Limiter**
+- A new effect for the master, or any track: it raises the level and never lets a peak over the **Ceiling**. **Gain**, **Ceiling** and **Release**, with a gain reduction meter.
+
+**Compose**
+- Songs come out at about −14 LUFS, the level the streaming services play at: a song started with Compose has a Limiter on its master. In a project that already has something in it, or effects on its master, Compose leaves the master alone.
+- Every style mixed again: more body in salsa, son, chachachá and cumbia; more air and lows in the styles that sounded dull, bossa and bolero above all; less sub and more body in trap, electro and acid; the horns further forward in funk and latin house; softer shakers and maracas.
+
+**Ray Bass**
+- Darkblack's notes fall on the beat: its pluck came about 25 ms late.
+
+Songs you already have keep their mix.
+
+Built with raylang 1.27.140.
 
 ### 0.14.0 · 30 December 2026
 
